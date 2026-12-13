@@ -17,7 +17,26 @@ Here are some ideas to get you started:
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=25&duration=3000&pause=1000&random=false&width=435&lines=I%27m+HiMichael0820;A+Chinese+high+school+student)](https://git.io/typing-svg)
 
-![GitHub Data](https://github-readme-stats.vercel.app/api?username=Michaelshenmo&show_icons=true&include_all_commits=true)
+### Stats
+
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api?username=Michaelshenmo&show_icons=true&include_all_commits=true&theme=dark_github">
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=Michaelshenmo&show_icons=true&include_all_commits=true&theme=dark_github"
+      alt="Michaelshenmo 的 Stats" width=50%>
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Michaelshenmo&hide_title=true&langs_count=4&theme=dark_github">
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=Michaelshenmo&hide_title=true&langs_count=4&theme=dark_github"
+      alt="Michaelshenmo 的Top语言" width=29%>
+  </picture>
+</div>
 
 ### Tools I (used to) Use
 
